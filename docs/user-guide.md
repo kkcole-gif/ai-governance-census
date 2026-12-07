@@ -4,7 +4,7 @@ Revised November 12, 2026. This guide explains what the dataset records, how to 
 
 ## 1. What the census records
 
-The census records the documents through which US colleges and universities govern the use of artificial intelligence by students, faculty, and staff. The sample of 334 institutions comes from the 2025 Carnegie Classifications (seed 20261023). Every R1 institution is included, and the other strata are drawn at random (see the README for the stratum table).
+The census records the documents through which US colleges and universities govern the use of artificial intelligence by students, faculty, and staff. The sample of 374 institutions comes from the 2025 Carnegie Classifications (seed 20261023). Every R1 institution is included, and the other strata are drawn at random (see the README for the stratum table).
 
 The unit of record is the document, and documents nest within institutions. One institution carries anywhere from no documents to more than twenty, because AI rules at a single university sit in provost memos, honor codes, teaching center pages, IT standards, library guides, license announcements, and school policies, and these documents often disagree with one another. The dataset keeps every such document as a separate row so a reader sees where each rule lives, who issued it, and whom it addresses.
 

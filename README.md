@@ -1,6 +1,6 @@
 # AI Governance Census of US Colleges and Universities
 
-A stratified census of the documents through which US colleges and universities govern artificial intelligence: policies, honor code clauses, syllabus requirements, teaching and student guidance, IT and data rules, procurement and licensing announcements, committee reports, and strategic initiatives. The sample of 334 institutions is drawn from the 2025 Carnegie Classifications.
+A stratified census of the documents through which US colleges and universities govern artificial intelligence: policies, honor code clauses, syllabus requirements, teaching and student guidance, IT and data rules, procurement and licensing announcements, committee reports, and strategic initiatives. The sample of 374 institutions is drawn from the 2025 Carnegie Classifications.
 
 Status: version 0.11 (7 December 2026) releases the inventory for 248 institutions: the ten pilot institutions, all 177 R1 institutions, all 40 drawn R2 institutions, and all 25 drawn doctoral institutions outside R1 and R2 (3,199 document rows). Of these, 2,027 rows were verified against the live document or a copy downloaded locally, 399 record a body or policy announced without a published document, and each remaining row states why it was not verified. Two supplementary layers, kept out of all counts, cover natural resources units and English, Science and Technology Studies, and Psychology units at 31 institutions. Every row records the unit that issued it and, for a school, department, program, or writing center, its discipline in the 2020 Classification of Instructional Programs. The full census is in progress and releases in batches. Version 1.0 will add specification-scale scores from the coding pass.
 
@@ -8,7 +8,7 @@ Status: version 0.11 (7 December 2026) releases the inventory for 248 institutio
 
 | Path | What it holds |
 | --- | --- |
-| `data/sample_drawn_institutions.csv` | The 334 drawn institutions, with stratum, draw rule, UNITID, and Carnegie attributes |
+| `data/sample_drawn_institutions.csv` | The 374 drawn institutions, with stratum, draw rule, UNITID, and Carnegie attributes |
 | `data/inventory.csv` | One row per document for every institution searched so far, all fields of the per-document record, with a Batch column naming the release batch, and the unit level and CIP family and series of the issuing unit |
 | `data/institution_log.csv` | One row per institution searched: search date, result, document count, recorded absences |
 | `data/pilot_inventory.csv`, `data/pilot_institution_log.csv` | The October 2026 pilot subset, kept as released |
@@ -20,7 +20,7 @@ Status: version 0.11 (7 December 2026) releases the inventory for 248 institutio
 
 ## Design in brief
 
-The frame holds 1,446 public and private nonprofit institutions in the 50 states, DC, and Puerto Rico. It excludes private for-profit institutions, associate-focus institutions, R1 and R2 medical schools and health science centers, other Special Focus categories, and territories other than Puerto Rico. Random draws use seed 20261023.
+The frame holds 1,446 public and private nonprofit institutions in the 50 states, DC, and Puerto Rico. It excludes private for-profit institutions, associate-focus institutions, R1 and R2 medical schools and health science centers, other Special Focus categories, and territories other than Puerto Rico. Random draws use seed 20261023. Stratum 10, added on 7 December 2026, draws from the 967 public and private nonprofit associate-focus institutions in the 50 states and DC (Mixed or Professions-focused classification, no R1 or R2 designation), using its own generator (`scripts/draw_associate.py`) so that every earlier draw stands unchanged.
 
 | Stratum | Population | Drawn | Draw rule |
 | --- | --- | --- | --- |
@@ -32,6 +32,8 @@ The frame holds 1,446 public and private nonprofit institutions in the 50 states
 | 6 Puerto Rico | 30 | 10 | Both R2 institutions plus a random 8 |
 | 7 Primarily online, Large or Very Large | 7 | 7 | Purposive, all |
 | 8 Existing corpus, in frame, not drawn | 3 | 3 | Purposive carry-over, reported separately |
+| 9 Existing corpus, outside frame | 2 | 2 | Purposive carry-over, reported separately |
+| 10 Associate focus | 967 | 40 | Random, proportional to control (added 7 December 2026) |
 
 A document enters the inventory when it passes four tests: institutional authorship, a governance function, AI as its object (the use of AI tools by students, faculty, or staff, whatever term the document uses), and public availability. Each document is coded Standalone or Embedded. Institution-level results are reported as three nested counts, always named: institutions with any qualifying document, institutions with at least one standalone document, and institutions with a formal policy that names AI, with system-only cases reported separately.
 

@@ -1,6 +1,6 @@
 ## About this census
 
-The AI Governance Census records the documents through which US colleges and universities govern the use of artificial intelligence by students, faculty, and staff. Its sample of 334 institutions comes from the 2025 Carnegie Classifications. Every R1 institution is included, and institutions in the other strata are drawn at random.
+The AI Governance Census records the documents through which US colleges and universities govern the use of artificial intelligence by students, faculty, and staff. Its sample of 374 institutions comes from the 2025 Carnegie Classifications. Every R1 institution is included, and institutions in the other strata are drawn at random.
 
 ### What a row is
 
