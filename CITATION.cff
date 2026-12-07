@@ -2,16 +2,16 @@ cff-version: 1.2.0
 message: "If you use this dataset, please cite it as below, using the Zenodo DOI of the version you used."
 title: "AI Governance Census of US Colleges and Universities"
 type: dataset
-version: "0.10b"
+version: "0.11"
 date-released: 2026-12-07
-doi: 10.5281/zenodo.24946106
+doi: 10.5281/zenodo.24946510
 identifiers:
   - type: doi
-    value: 10.5281/zenodo.24946106
-    description: "Version 0.10b, Zenodo"
+    value: 10.5281/zenodo.24946510
+    description: "Version 0.11, Zenodo"
   - type: url
-    value: https://github.com/kkcole-gif/ai-governance-census/releases/tag/v0.10b
-    description: "GitHub release v0.10b"
+    value: https://github.com/kkcole-gif/ai-governance-census/releases/tag/v0.11
+    description: "GitHub release v0.11"
   - type: doi
     value: 10.5281/zenodo.23887259
     description: "Concept DOI, all versions"
