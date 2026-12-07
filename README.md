@@ -9,7 +9,7 @@ Status: version 0.10b (7 December 2026) releases the inventory for 248 instituti
 | Path | What it holds |
 | --- | --- |
 | `data/sample_drawn_institutions.csv` | The 334 drawn institutions, with stratum, draw rule, UNITID, and Carnegie attributes |
-| `data/inventory.csv` | One row per document for every institution searched so far, all fields of the per-document record, with a Batch column naming the release batch, and Unit level, CIP code, and CIP title for the issuing unit |
+| `data/inventory.csv` | One row per document for every institution searched so far, all fields of the per-document record, with a Batch column naming the release batch, and the unit level and CIP family and series of the issuing unit |
 | `data/institution_log.csv` | One row per institution searched: search date, result, document count, recorded absences |
 | `data/pilot_inventory.csv`, `data/pilot_institution_log.csv` | The October 2026 pilot subset, kept as released |
 | `data/pilot_protocol_findings.csv` | Changes to the protocol the pilot produced, with their status |
