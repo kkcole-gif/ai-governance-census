@@ -22,7 +22,7 @@ Choose Provost or Academic Affairs in the issuing-office filter. The census read
 
 Open the Contradictions tab, or filter the inventory to rows where Contradiction with another document is not N. Each entry names the other document.
 
-Caution: a contradiction is recorded on the document stating it, so one conflict between two documents appears once or twice depending on how each document reads.
+Caution: a contradiction is recorded on the document stating it, so one conflict between two documents appears once or twice depending on how each document reads. From the doctoral stratum forward, a contradiction means two texts stating opposed rules for the same people and tools. Differences of emphasis, delegation, or scope appear in Notes as a tension and are not counted (codebook, section 7).
 
 ### Has an institution's AI language changed over time?
 
