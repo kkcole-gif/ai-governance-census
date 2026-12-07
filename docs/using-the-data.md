@@ -18,6 +18,12 @@ Caution: R1 institutions are a census, while the other strata are random draws. 
 
 Choose Provost or Academic Affairs in the issuing-office filter. The census reads the issuing office from the document itself, never from the domain hosting it, so a teaching center page on a provost's website is recorded under the teaching center.
 
+### Which documents did a school, college, or department issue?
+
+In the downloaded inventory, filter on Unit level (System, Institution-wide, School or college, Department or program, Unclear) and, for a discipline, on CIP code or CIP title. The code follows the 2020 Classification of Instructional Programs, at the two-digit family (14 Engineering, 52 Business) or at the four-digit series where the unit is one program (22.01 Law, 51.38 Registered Nursing). A college spanning several families, such as a college of arts and sciences, carries a unit level and no code. In version 0.11, 262 rows come from a school, college, department, or program, and 208 of them carry a code, at 104 institutions. Health professions lead (54 rows at 40 institutions), followed by business (23 at 19), engineering (21 at 14), English (18 at 16), and law (17 at 15).
+
+Caution: the census searches each institution from its central offices outward, so a unit document enters the record only where the search reached it. The field shows where disciplinary rules surfaced and supports no comparison of rates between disciplines. For that, use the supplementary layers, which search every unit of a named kind at 31 institutions.
+
 ### Where do an institution's own documents disagree?
 
 Open the Contradictions tab, or filter the inventory to rows where Contradiction with another document is not N. Each entry names the other document.
