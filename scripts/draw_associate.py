@@ -10,6 +10,11 @@ Institutions already in the census (Austin Community College District, stratum 9
 out of the pool. Draw: 40, proportional to control with largest-remainder rounding, simple
 random sample within each control cell sorted by UNITID. The draw uses its own generator,
 random.Random("20261023-associate"), so the draws of build_frame.py are unchanged.
+
+Extension, 2026-12-08: the sample rises to 80. The first 40 stand as drawn. The same generator
+continues, allocates 80 proportionally to control with largest-remainder rounding, and draws the
+difference from each control cell's institutions not already drawn. Rows from the extension carry
+the Draw value "random, proportional by control (extension to 80)".
 """
 import openpyxl, random, collections, csv, sys
 sys.path.insert(0, __file__.rsplit('/', 1)[0])
@@ -39,13 +44,24 @@ for k, _ in sorted(quotas.items(), key=lambda kv: -(kv[1] - int(kv[1])))[:N - su
 drawn = []
 for k in sorted(groups):
     drawn += rng.sample(sorted(groups[k], key=lambda r: r[ix['unitid']]), alloc[k])
+first = {r[ix['unitid']] for r in drawn}
+N2 = 80
+q2 = {k: N2 * len(v) / len(pool) for k, v in groups.items()}
+a2 = {k: int(q) for k, q in q2.items()}
+for k, _ in sorted(q2.items(), key=lambda kv: -(kv[1] - int(kv[1])))[:N2 - sum(a2.values())]: a2[k] += 1
+ext = []
+for k in sorted(groups):
+    rest = sorted([r for r in groups[k] if r[ix['unitid']] not in first], key=lambda r: r[ix['unitid']])
+    ext += rng.sample(rest, a2[k] - alloc[k])
+extids = {r[ix['unitid']] for r in ext}
+drawn += ext
 drawn.sort(key=lambda r: r[ix['instnm']])
-print('population', len(pool), {CONTROL[k]: len(v) for k, v in groups.items()}, 'allocation', {CONTROL[k]: v for k, v in alloc.items()})
+print('population', len(pool), {CONTROL[k]: len(v) for k, v in groups.items()}, 'allocation', {CONTROL[k]: v for k, v in alloc.items()}, 'at 80', {CONTROL[k]: v for k, v in a2.items()})
 cols = ['Stratum','Draw','UNITID','Institution','City','State','Control','Award level focus','Institutional classification 2025','Research designation 2025','Size','Setting','HBCU','HSI','Tribal','Land-grant','In existing corpus','Website']
 with open(out, 'w', newline='') as f:
     w = csv.DictWriter(f, cols); w.writeheader()
     for r in drawn:
-        w.writerow({'Stratum': '10 Associate sample', 'Draw': 'random, proportional by control', 'UNITID': r[ix['unitid']],
+        w.writerow({'Stratum': '10 Associate sample', 'Draw': 'random, proportional by control' + (' (extension to 80)' if r[ix['unitid']] in extids else ''), 'UNITID': r[ix['unitid']],
             'Institution': r[ix['instnm']], 'City': r[ix['city']], 'State': r[ix['stabbr']], 'Control': CONTROL[r[ix['control']]],
             'Award level focus': ALF[r[ix['ic2025alf']]], 'Institutional classification 2025': r[ix['ic2025name']],
             'Research designation 2025': r[ix['research2025name']], 'Size': SIZE.get(r[ix['ic2025size']]), 'Setting': SETTING.get(r[ix['setting2025']]),
