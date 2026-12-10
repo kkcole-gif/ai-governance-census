@@ -15,6 +15,7 @@ Status: version 0.11 (7 December 2026) releases the inventory for 248 institutio
 | `data/pilot_protocol_findings.csv` | Changes to the protocol the pilot produced, with their status |
 | `data/supplement_natural_resources_inventory.csv`, `data/supplement_natural_resources_log.csv` | Supplementary layer: forestry, environmental science, conservation biology, and natural resources units at 31 institutions (searched 4 November 2026), kept out of all census counts. Companion to the department layer below |
 | `data/supplement_departments_inventory.csv`, `data/supplement_departments_log.csv` | Supplementary layer: English, Science and Technology Studies, and Psychology units at the same 31 institutions (searched 19 to 23 November 2026), kept out of all census counts. Companion to the natural resources layer above; baseline for the CWSP unit reports prepared for the CHASS Curriculum Accelerator |
+| `data/supplement_licenses_documents.csv`, `data/supplement_licenses_institutions.csv` | License layer: the AI tools each institution's documents name, whether the institution provides, approves, or restricts each one, and whether a provided tool is purchased or bundled with existing software (codebook section 9) |
 | `scripts/build_frame.py` | Builds the sampling frame and reproduces every random draw from the 2025 Carnegie Public Data File |
 | `docs/` | Protocol and codebook (in preparation) |
 
