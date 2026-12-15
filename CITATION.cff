@@ -2,16 +2,13 @@ cff-version: 1.2.0
 message: "If you use this dataset, please cite it as below, using the Zenodo DOI of the version you used."
 title: "AI Governance Census of US Colleges and Universities"
 type: dataset
-version: "0.11"
-date-released: 2026-12-07
-doi: 10.5281/zenodo.24946510
+version: "0.12"
+date-released: 2026-12-15
+doi: 10.5281/zenodo.23887259
 identifiers:
-  - type: doi
-    value: 10.5281/zenodo.24946510
-    description: "Version 0.11, Zenodo"
   - type: url
-    value: https://github.com/kkcole-gif/ai-governance-census/releases/tag/v0.11
-    description: "GitHub release v0.11"
+    value: https://github.com/kkcole-gif/ai-governance-census/releases/tag/v0.12
+    description: "GitHub release v0.12"
   - type: doi
     value: 10.5281/zenodo.23887259
     description: "Concept DOI, all versions"
@@ -21,7 +18,7 @@ authors:
     affiliation: "North Carolina State University"
     email: "kkcole2@ncsu.edu"
 license: CC-BY-4.0
-abstract: "A stratified census of the documents through which US colleges and universities govern artificial intelligence, drawn from the 2025 Carnegie Classifications (374 institutions, seed 20261023)."
+abstract: "A stratified census of the documents through which US colleges and universities govern artificial intelligence, drawn from the 2025 Carnegie Classifications (414 institutions, seed 20261023, with the associate's sample drawn by its own generator)."
 keywords:
   - artificial intelligence
   - higher education

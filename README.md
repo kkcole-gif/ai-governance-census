@@ -2,7 +2,7 @@
 
 A stratified census of the documents through which US colleges and universities govern artificial intelligence: policies, honor code clauses, syllabus requirements, teaching and student guidance, IT and data rules, procurement and licensing announcements, committee reports, and strategic initiatives. The sample of 374 institutions is drawn from the 2025 Carnegie Classifications.
 
-Status: version 0.11 (7 December 2026) releases the inventory for 248 institutions: the ten pilot institutions, all 177 R1 institutions, all 40 drawn R2 institutions, and all 25 drawn doctoral institutions outside R1 and R2 (3,199 document rows). Of these, 2,027 rows were verified against the live document or a copy downloaded locally, 399 record a body or policy announced without a published document, and each remaining row states why it was not verified. Two supplementary layers, kept out of all counts, cover natural resources units and English, Science and Technology Studies, and Psychology units at 31 institutions. Every row records the unit that issued it and, for a school, department, program, or writing center, its discipline in the 2020 Classification of Instructional Programs. The full census is in progress and releases in batches. Version 1.0 will add specification-scale scores from the coding pass.
+Status: version 0.12 (15 December 2026) releases the inventory for 356 institutions: the ten pilot institutions, all 177 R1 institutions, all 40 drawn R2 institutions, all 25 drawn doctoral institutions outside R1 and R2, all 40 drawn Master's institutions, all 30 drawn Baccalaureate institutions, and 42 of the 80 drawn associate's colleges (3,784 document rows). Of these, 2,469 rows were verified against the live document or a copy downloaded locally, 448 record a body or policy announced without a published document, and each remaining row states why it was not verified. Three supplementary layers, kept out of all counts, cover natural resources units and English, Science and Technology Studies, and Psychology units at 31 institutions, and the AI tools named, provided, approved, or restricted at the 314 institutions through the Baccalaureate stratum. Every row records the unit that issued it and, for a school, department, program, or writing center, its discipline in the 2020 Classification of Instructional Programs. The full census is in progress and releases in batches. Version 1.0 will add specification-scale scores from the coding pass.
 
 ## Contents
 
@@ -51,7 +51,7 @@ The Carnegie Public Data File is published by the American Council on Education 
 
 ## Citation
 
-Cite the archived release through its Zenodo DOI. The concept DOI https://doi.org/10.5281/zenodo.23887259 always resolves to the latest version; version 0.11 is https://doi.org/10.5281/zenodo.24946510. `CITATION.cff` carries the current citation, and each later version receives its own DOI.
+Cite the archived release through its Zenodo DOI. The concept DOI https://doi.org/10.5281/zenodo.23887259 always resolves to the latest version; version 0.11 is https://doi.org/10.5281/zenodo.24946510, and version 0.12 receives its own DOI when it is archived. `CITATION.cff` carries the current citation, and each later version receives its own DOI.
 
 ## License
 
