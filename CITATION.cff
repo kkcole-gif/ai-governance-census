@@ -4,8 +4,11 @@ title: "AI Governance Census of US Colleges and Universities"
 type: dataset
 version: "0.12"
 date-released: 2026-12-15
-doi: 10.5281/zenodo.23887259
+doi: 10.5281/zenodo.25246600
 identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25246600
+    description: "Version 0.12, Zenodo"
   - type: url
     value: https://github.com/kkcole-gif/ai-governance-census/releases/tag/v0.12
     description: "GitHub release v0.12"
