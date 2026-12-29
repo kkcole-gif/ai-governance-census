@@ -414,3 +414,59 @@ UNITID,Institution,Stratum,Tool,Scope,Purchase type,Earliest document date,Docum
 459949,Texas A&M University-San Antonio,5 Baccalaureate sample,Zoom AI Companion,unclear,Bundled,2024-12-10,1,29.01.05 Artificial Intelligence (System Regulation)
 218654,University of South Carolina Beaufort,5 Baccalaureate sample,Copilot (Microsoft),faculty and staff only,Bundled,2026,1,Academic Affairs Faculty Handbook 2026-2027
 200572,Valley City State University,5 Baccalaureate sample,Copilot (Microsoft),all students,Bundled,,3,AI (Artificial Intelligence) Review Board: FAQ (OneStop article) | How to Install General Purpose AI Tools (OneStop article) | AI Tools for Learning and Study Support (OneStop article)
+168607,Alpena Community College,10 Associate sample,Grammarly,faculty and staff only,Purchased,,1,(College-wide AI policy reported as in development)
+223427,Blinn College District,10 Associate sample,Copilot (Microsoft),faculty and staff only,Unclear,,2,"(Blinn AI Hub, internal SharePoint site of AI resources and training) | (Microsoft Copilot license for faculty and staff)"
+190585,CUNY Hostos Community College,10 Associate sample,Copilot (Microsoft),all students,Bundled,,1,AI Corner
+190628,CUNY LaGuardia Community College,10 Associate sample,Copilot (Microsoft),all students,Bundled,2026-06-12,2,Using GenAI at LaGuardia: A Student Guide | Tips for Discouraging Unauthorized Use of Generative AI in Writing Assignments (English Department)
+208390,Chemeketa Community College,10 Associate sample,Copilot (Microsoft),faculty and staff only,Bundled,,1,"What tools should I use? (AI Tools, Center for Academic Innovation, Faculty Hub)"
+208390,Chemeketa Community College,10 Associate sample,Copilot Studio,faculty and staff only,Unclear,,1,"What tools should I use? (AI Tools, Center for Academic Innovation, Faculty Hub)"
+208390,Chemeketa Community College,10 Associate sample,Gemini (Google),faculty and staff only,Bundled,,1,"What tools should I use? (AI Tools, Center for Academic Innovation, Faculty Hub)"
+208390,Chemeketa Community College,10 Associate sample,Khanmigo,faculty and staff only,Unclear,,1,"What tools should I use? (AI Tools, Center for Academic Innovation, Faculty Hub)"
+208390,Chemeketa Community College,10 Associate sample,Zoom AI Companion,faculty and staff only,Bundled,,1,"Zoom AI Companion (Center for Academic Innovation, Faculty Hub)"
+112190,City College of San Francisco,10 Associate sample,Copilot (Microsoft),faculty and staff only,Bundled,,1,Artificial Intelligence at City College of San Francisco (AI Workgroup recommendations)
+112190,City College of San Francisco,10 Associate sample,Gemini (Google),all students,Bundled,2025-09-10,2,Artificial Intelligence at City College of San Francisco (AI Workgroup recommendations) | California Community Colleges and Google Launch Nation's Largest Higher Education Systemwide AI Partnership to Equip Millions of Students for the Future Workforce (press release)
+112190,City College of San Francisco,10 Associate sample,Nectir AI,faculty and staff only,Unclear,,1,Artificial Intelligence at City College of San Francisco (AI Workgroup recommendations)
+112190,City College of San Francisco,10 Associate sample,Playlab,faculty and staff only,Unclear,,1,Artificial Intelligence at City College of San Francisco (AI Workgroup recommendations)
+112190,City College of San Francisco,10 Associate sample,Zoom AI Companion,faculty and staff only,Bundled,,1,Artificial Intelligence at City College of San Francisco (AI Workgroup recommendations)
+475565,CUNY Stella and Charles Guttman Community College,10 Associate sample,BoodleBox,pilot or limited,Purchased,2025-06-09,1,Guttman Community College Advances AI Integration in Higher Education with BoodleBox (college news item)
+475565,CUNY Stella and Charles Guttman Community College,10 Associate sample,ChatGPT (OpenAI),pilot or limited,Purchased,2025-06-09,1,Guttman Community College Advances AI Integration in Higher Education with BoodleBox (college news item)
+475565,CUNY Stella and Charles Guttman Community College,10 Associate sample,Claude (Anthropic),pilot or limited,Purchased,2025-06-09,1,Guttman Community College Advances AI Integration in Higher Education with BoodleBox (college news item)
+475565,CUNY Stella and Charles Guttman Community College,10 Associate sample,Gemini (Google),pilot or limited,Purchased,2025-06-09,1,Guttman Community College Advances AI Integration in Higher Education with BoodleBox (college news item)
+475565,CUNY Stella and Charles Guttman Community College,10 Associate sample,Perplexity,pilot or limited,Purchased,2025-06-09,1,Guttman Community College Advances AI Integration in Higher Education with BoodleBox (college news item)
+110334,Cabrillo College,10 Associate sample,Adobe Firefly,faculty and staff only,Bundled,2025-06-10,1,Cabrillo College licensed Generative Artificial Intelligence (GenAI) capabilities (IT knowledge base article)
+110334,Cabrillo College,10 Associate sample,Copilot (Microsoft),all students,Bundled,2025-06-10,1,Cabrillo College licensed Generative Artificial Intelligence (GenAI) capabilities (IT knowledge base article)
+110334,Cabrillo College,10 Associate sample,Gemini (Google),all students,Bundled,2025-06-10,1,Cabrillo College licensed Generative Artificial Intelligence (GenAI) capabilities (IT knowledge base article)
+110334,Cabrillo College,10 Associate sample,Zoom AI Companion,faculty and staff only,Bundled,2025-06-10,1,Cabrillo College licensed Generative Artificial Intelligence (GenAI) capabilities (IT knowledge base article)
+130907,Delaware Technical Community College-Terry,10 Associate sample,Copilot (Microsoft),faculty and staff only,Bundled,2025-11-17,1,"CCIT Newsletter, December 2025 (item ""Copilot"")"
+113236,Cypress College,10 Associate sample,Gemini (Google),all students,Bundled,2025-09-10,1,California Community Colleges and Google Launch Nation's Largest Higher Education Systemwide AI Partnership to Equip Millions of Students for the Future Workforce (press release)
+114266,Evergreen Valley College,10 Associate sample,Gemini (Google),all students,Bundled,2025-09-10,1,California Community Colleges and Google Launch Nation's Largest Higher Education Systemwide AI Partnership to Equip Millions of Students for the Future Workforce (press release)
+133386,Daytona State College,10 Associate sample,Copilot (Microsoft),unclear,Bundled,2024-08-23,4,"A.I. FAQ (Generative AI InfoGuide) | Copilot and DSC | Why Copilot First? | Computer Network and Internet Acceptable Use Policy, in 2026-2027 Student Handbook & Planner"
+235103,Edmonds College,10 Associate sample,Gemini (Google),all students,Bundled,2024-09-25,2,Guidelines for Ethical and Responsible Use of AI (AI 1.0.0 Policy Supplemental Document) | Frequently Asked AI Questions (FAQs) and Do’s and Don’ts (AI 1.0.0 Policy Supplemental Document)
+117274,Lassen Community College,10 Associate sample,Gemini (Google),all students,Bundled,2025-09-10,1,California Community Colleges and Google Launch Nation's Largest Higher Education Systemwide AI Partnership to Equip Millions of Students for the Future Workforce (press release)
+147378,Moraine Valley Community College,10 Associate sample,Copilot (Microsoft),faculty and staff only,Bundled,2026-08-17,1,Artificial Intelligence (AI) Usage Guidelines
+204820,Ohio University-Chillicothe Campus,10 Associate sample,Copilot (Microsoft),all students,Bundled,,3,AI: Cybersecurity Awareness and Guidance | Frequently Asked Questions About Artificial Intelligence for Graduate Students | Artificial Intelligence (AI) library guide: Ethics & Responsible Use of AI; AI Tools at Ohio University
+232867,New River Community College,10 Associate sample,Copilot (Microsoft),unclear,Bundled,2026-07-10,2,VCCS Enterprise AI Solution Baseline | AI Tools & Resources
+232867,New River Community College,10 Associate sample,Gemini (Google),unclear,Bundled,2026-07-10,2,VCCS Enterprise AI Solution Baseline | AI Tools & Resources
+232867,New River Community College,10 Associate sample,Claude (Anthropic),pilot or limited,Purchased,,1,AI Tools & Resources
+147800,Oakton College,10 Associate sample,Gemini (Google),faculty and staff only,Bundled,2025-11-18,1,Google Gemini (knowledge base article 20144)
+127884,Pueblo Community College,10 Associate sample,BoodleBox,all students,Purchased,2025-11-19,1,(BoodleBox access for all PCC students and employees)
+230746,Salt Lake Community College,10 Associate sample,Copilot (Microsoft),all students,Bundled,2025-07-26,3,Microsoft Copilot AI at SLCC | 2026-2029 SLCC Artificial Intelligence (AI) Adoption Plan | An AI for Students: Copilot
+230746,Salt Lake Community College,10 Associate sample,Bruin-AI,faculty and staff only,Unclear,2026-12-08,1,What Is Bruin-AI?
+230746,Salt Lake Community College,10 Associate sample,ChatGPT (OpenAI),faculty and staff only,Unclear,2026-12-08,1,What Is Bruin-AI?
+230746,Salt Lake Community College,10 Associate sample,Claude (Anthropic),faculty and staff only,Unclear,2026-12-08,1,What Is Bruin-AI?
+230746,Salt Lake Community College,10 Associate sample,Gemini (Google),faculty and staff only,Unclear,2026-12-08,1,What Is Bruin-AI?
+233639,Southside Virginia Community College,10 Associate sample,Copilot (Microsoft),unclear,Bundled,2026-07-10,2,VCCS Enterprise AI Solution Baseline | AI Tools & Resources
+233639,Southside Virginia Community College,10 Associate sample,Gemini (Google),unclear,Bundled,2026-07-10,2,VCCS Enterprise AI Solution Baseline | AI Tools & Resources
+233639,Southside Virginia Community College,10 Associate sample,Claude (Anthropic),pilot or limited,Purchased,,1,AI Tools & Resources
+137078,St Petersburg College,10 Associate sample,Copilot (Microsoft),all students,Bundled,2025-06-17,1,"Microsoft Campus Agreement amendment, Copilot and Fabric (Board of Trustees agenda, June 17, 2025)"
+233772,Tidewater Community College,10 Associate sample,Copilot (Microsoft),unclear,Bundled,2026-07-10,2,VCCS Enterprise AI Solution Baseline | AI Tools & Resources
+233772,Tidewater Community College,10 Associate sample,Gemini (Google),unclear,Bundled,2026-07-10,2,VCCS Enterprise AI Solution Baseline | AI Tools & Resources
+233772,Tidewater Community College,10 Associate sample,Claude (Anthropic),pilot or limited,Purchased,,1,AI Tools & Resources
+201946,University of Cincinnati-Clermont College,10 Associate sample,BearcatsGPT,all students,Unclear,2026-07-27,2,BearcatsGPT | Claude now available in BearcatsGPT AI platform
+201946,University of Cincinnati-Clermont College,10 Associate sample,Claude (Anthropic),all students,Unclear,2026-07-27,1,Claude now available in BearcatsGPT AI platform
+201946,University of Cincinnati-Clermont College,10 Associate sample,LinkedIn Learning AI Coach,all students,Bundled,2025-03-27,1,"New AI tools available to UC students, faculty and staff"
+201946,University of Cincinnati-Clermont College,10 Associate sample,Zoom AI Companion,all students,Bundled,2025-03-27,1,"New AI tools available to UC students, faculty and staff"
+141839,University of Hawaii Maui College,10 Associate sample,Copilot (Microsoft),unclear,Bundled,,1,Artificial Intelligence at UH (ITS page on AI tools and data)
+141839,University of Hawaii Maui College,10 Associate sample,Gemini (Google),unclear,Bundled,,2,Artificial Intelligence at UH (ITS page on AI tools and data) | Google AI Pro for Education Licenses
+141839,University of Hawaii Maui College,10 Associate sample,Otter.ai,unclear,Purchased,,1,Artificial Intelligence at UH (ITS page on AI tools and data)
+141839,University of Hawaii Maui College,10 Associate sample,Zoom AI Companion,unclear,Bundled,,1,Artificial Intelligence at UH (ITS page on AI tools and data)
