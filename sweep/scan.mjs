@@ -42,8 +42,9 @@ function hits(t, rx, far) {
   return o;
 }
 export default async function () {
-  const host = location.host.toLowerCase(); let k = 0; for (const c of host) k = (k * 31 + c.charCodeAt(0)) % 64;
-  const J = (await (await fetch(`${B}t/${k}.json`)).json())[host] || []; const out = [];
+  const here = location.host.toLowerCase(), alt = here.startsWith('www.') ? here.slice(4) : 'www.' + here; let J = [], host = here; const out = [];
+  for (const h of [here, alt]) { let k = 0; for (const c of h) k = (k * 31 + c.charCodeAt(0)) % 64; J = (await (await fetch(`${B}t/${k}.json`)).json())[h] || []; if (J.length) { host = h; break; } }
+  if (host !== here) J = J.map(([r, u, q, n]) => [r, u.replace('://' + host, '://' + here), q, n]);
   const one = async ([row, u, q, need]) => {
     try {
       const x = await text(u.replace(/^https?:/, location.protocol)); if (!x.t && !x.f) return out.push(`${row}|${x.s}|0`);
