@@ -71,7 +71,7 @@ The department layer is the baseline for the CWSP unit reports on AI governance 
 
 ## 9. License layer
 
-Two supplementary files record which AI tools each institution's documents name, and on what terms. They are derived from the inventory, cover the R1, R2, Doctoral, Master's, and Baccalaureate strata, and add no document to the census. A tool enters the layer wherever a verified, flagged, announced, or sign-in-protected row names it in its vendor field, its quoted sentence, its recorded stance, or its notes.
+Two supplementary files record which AI tools each institution's documents name, and on what terms. They are derived from the inventory, cover every institution in the census, and add no document to it. A tool enters the layer wherever a verified, flagged, announced, or sign-in-protected row names it in its vendor field, its quoted sentence, its recorded stance, or its notes.
 
 data/supplement_licenses_documents.csv holds one row for each tool named in each document, with the document's UNITID, institution, stratum, title, address, and status, and four fields of its own.
 
